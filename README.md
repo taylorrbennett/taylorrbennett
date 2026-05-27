@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Taylor Bennett 👋
 
-<!--
-**taylorrbennett/taylorrbennett** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I'm currently pursuing an MSc in Computer Science with interests in software development, cybersecurity, and business technology solutions. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Currently Working On
+🎮 Dissertation Project — Designing and developing a Java-based trivia game application.
+
+Current areas of focus include:
+- Java application development
+- SQL database integration
+- Object-Oriented Programming (OOP)
+- Game logic and user interaction
+- Backend data management
+
+---
+
+## 🛠️ Technologies & Tools
+- Java
+- SQL
+- Git & GitHub
+- IntelliJ IDEA
+- MySQL
+- Object-Oriented Programming
+- Database Design
+
+---
+
+## 📚 Currently Learning
+- Cybersecurity Fundamentals
+- Secure Software Development
+- Backend Development
+- Database Management
+- Software Engineering Principles
+
